@@ -15,6 +15,9 @@ setting.
 Sound goes to whatever Q2 Pod is playing through: the headphone jack, Bluetooth or a USB DAC. On
 USB it opens the first USB-Audio card at 44.1 kHz 16-bit. The volume starts where Q2 Pod's was.
 
+After Q2 Pod moves Groovebox, use `.q2/apps/groovebox/` for the kits, projects and
+`freeze.txt` listed under `.groovebox/` below.
+
 ## Making a beat
 
 Open it and press **Start**: a plain beat is already there. Tap the numbered boxes to add or remove
